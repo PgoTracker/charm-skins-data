@@ -386,5 +386,15 @@
         "hash": "b4cfe4f5b256ad78ad7dba7db4aa95b0bd17efc2f2e20cb7076b04a4900bdefe"
       }
     }
+  },
+  "76561199189158785": {
+    "steamid": "76561199189158785",
+    "name": "harvestmoon_x",
+    "display": "harvestmoon_x",
+    "assets": {
+      "emission": {
+        "hash": "df8e0020e8bb5086acd4a4477e799afa3bd984779d24b38959b621c3170c0d4a"
+      }
+    }
   }
 }
