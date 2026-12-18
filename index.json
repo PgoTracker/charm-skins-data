@@ -399,5 +399,15 @@
         "hash": "f59c384765ce475b98d579b3b8b09610139f6381db57ba67be7303bf22ffff5f"
       }
     }
+  },
+  "76561198208114669": {
+    "steamid": "76561198208114669",
+    "name": "clevclov",
+    "display": "clevclov",
+    "assets": {
+      "skin": {
+        "hash": "5a2b6cd97af0cac2657027dcea0f68afab4482dfc87ee43e0cd674c94adfd52b"
+      }
+    }
   }
 }
