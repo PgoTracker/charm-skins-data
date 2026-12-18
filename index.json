@@ -407,6 +407,9 @@
     "assets": {
       "skin": {
         "hash": "5a2b6cd97af0cac2657027dcea0f68afab4482dfc87ee43e0cd674c94adfd52b"
+      },
+      "emission": {
+        "hash": "6e493e1be18d1257779ce330c434809a755b10a321defc611b9160f0f69d737d"
       }
     }
   }
