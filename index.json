@@ -412,5 +412,15 @@
         "hash": "0ffea324604e8ed6bfd7eeb83dbcd9d5f5b014886ab0683a6da4a5af59d4d281"
       }
     }
+  },
+  "76561198190531842": {
+    "steamid": "76561198190531842",
+    "name": "alittletoosaucy",
+    "display": "ALittleTooSaucy",
+    "assets": {
+      "skin": {
+        "hash": "2341eb4e45597f49db190f13ff0c0e8ee133a7814d2074e949f629054781ac9c"
+      }
+    }
   }
 }
