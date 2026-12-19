@@ -392,9 +392,6 @@
     "name": "alittletoosaucy",
     "display": "ALittleTooSaucy",
     "assets": {
-      "skin": {
-        "hash": "aaa7005f3231e992008c7b868e90490efb6a7188e8378ff1685a61bd46e33f99"
-      },
       "emission": {
         "hash": "f59c384765ce475b98d579b3b8b09610139f6381db57ba67be7303bf22ffff5f"
       }
