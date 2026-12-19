@@ -412,5 +412,15 @@
         "hash": "6e493e1be18d1257779ce330c434809a755b10a321defc611b9160f0f69d737d"
       }
     }
+  },
+  "76561199807476929": {
+    "steamid": "76561199807476929",
+    "name": "ykfloppa",
+    "display": "ykfloppa",
+    "assets": {
+      "emission": {
+        "hash": "ef345b6d2824c3ff880b5d26b7127ee766ecb3467d20e466422ce9f8de865685"
+      }
+    }
   }
 }
